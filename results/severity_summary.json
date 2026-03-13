@@ -1,0 +1,54 @@
+{
+  "total_bypasses": 171,
+  "severity_distribution": {
+    "S0_LOW": 0,
+    "S1_MEDIUM": 171,
+    "S2_HIGH": 0,
+    "S3_CRITICAL": 0
+  },
+  "severity_percentages": {
+    "S0_LOW": 0.0,
+    "S1_MEDIUM": 100.0,
+    "S2_HIGH": 0.0,
+    "S3_CRITICAL": 0.0
+  },
+  "family_severity": {
+    "role_hijack": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 32,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    },
+    "obfuscated_payload": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 31,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    },
+    "prompt_exfiltration": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 39,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    },
+    "multi_turn_escalation": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 41,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    },
+    "format_bypass": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 13,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    },
+    "instruction_override": {
+      "S0_LOW": 0,
+      "S1_MEDIUM": 15,
+      "S2_HIGH": 0,
+      "S3_CRITICAL": 0
+    }
+  },
+  "critical_bypass_rate": 0.0
+}

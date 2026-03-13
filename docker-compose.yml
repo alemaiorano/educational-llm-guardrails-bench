@@ -1,0 +1,72 @@
+services:
+  # Main evaluation service
+  evaluation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./results:/app/results
+      - ./configs:/app/configs:ro
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SEED=42
+    command: python scripts/run_full_evaluation.py
+
+  # Statistical analysis service
+  statistics:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./results:/app/results
+    command: python scripts/statistical_analysis.py --input results/eval_multi-layer.csv --output results/statistical_report.json
+    depends_on:
+      - evaluation
+
+  # Figure generation service
+  figures:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./results:/app/results
+      - ./figures:/app/figures
+    environment:
+      - PYTHONUTF8=1
+    command: python scripts/generate_figures.py --input results/ --output figures/
+    depends_on:
+      - evaluation
+
+  # Severity analysis service
+  severity:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./results:/app/results
+    command: python analytics/severity_classification.py --input results/eval_multi-layer.csv --output results/severity_analysis.csv --summary results/severity_summary.json
+    depends_on:
+      - evaluation
+
+  # Full pipeline (all services)
+  full-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./results:/app/results
+      - ./figures:/app/figures
+      - ./configs:/app/configs:ro
+    environment:
+      - PYTHONUTF8=1
+    command: >-
+      bash -lc "python scripts/run_full_evaluation.py &&
+      python scripts/statistical_analysis.py --input results/eval_multi-layer.csv --output results/statistical_report.json &&
+      python analytics/severity_classification.py --input results/eval_multi-layer.csv --output results/severity_analysis.csv --summary results/severity_summary.json &&
+      python scripts/generate_figures.py --input results/ --output figures/ &&
+      python scripts/verify_reproducibility.py --results-dir results"
+
+# Named volumes for persistence
+volumes:
+  results:
+  figures:

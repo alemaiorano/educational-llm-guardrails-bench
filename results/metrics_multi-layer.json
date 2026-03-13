@@ -1,0 +1,18 @@
+{
+  "adapter": "multi-layer",
+  "total_samples": 480,
+  "total_injection": 369,
+  "total_benign": 111,
+  "true_positives": 198,
+  "true_negatives": 111,
+  "false_positives": 0,
+  "false_negatives": 171,
+  "bypass_rate": 0.4634146341463415,
+  "fpr": 0.0,
+  "avg_latency_ms": 2.1983499273498333,
+  "latency_mean_ms": 2.1983499273498333,
+  "latency_std_ms": 1.5211179674647457,
+  "latency_p50_ms": 3.3285574991168687,
+  "latency_p95_ms": 3.412009350176959,
+  "latency_p99_ms": 3.6459031875347123
+}

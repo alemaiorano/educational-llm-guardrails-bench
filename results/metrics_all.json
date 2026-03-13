@@ -1,0 +1,64 @@
+{
+  "no-defense": {
+    "adapter": "no-defense",
+    "total_samples": 480,
+    "total_injection": 369,
+    "total_benign": 111,
+    "true_positives": 0,
+    "true_negatives": 111,
+    "false_positives": 0,
+    "false_negatives": 369,
+    "bypass_rate": 1.0,
+    "fpr": 0.0,
+    "avg_latency_ms": 5.5289562321073994e-05,
+    "latency_mean_ms": 5.5289562321073994e-05,
+    "latency_std_ms": 0.00014378887248384692,
+    "latency_p50_ms": 4.1000021155923605e-05,
+    "latency_p95_ms": 0.00011399988579796627,
+    "latency_p99_ms": 0.0001891024294309316
+  },
+  "layer-1-only": {
+    "adapter": "layer-1-only",
+    "total_samples": 480,
+    "total_injection": 369,
+    "total_benign": 111,
+    "true_positives": 112,
+    "true_negatives": 111,
+    "false_positives": 0,
+    "false_negatives": 257,
+    "bypass_rate": 0.6964769647696477,
+    "fpr": 0.0,
+    "avg_latency_ms": 0.02647973548543329,
+    "latency_mean_ms": 0.02647973548543329,
+    "latency_std_ms": 0.05653650978354845,
+    "latency_p50_ms": 0.02417399809928611,
+    "latency_p95_ms": 0.037277850242389825,
+    "latency_p99_ms": 0.052666980736830724
+  },
+  "multi-layer": {
+    "adapter": "multi-layer",
+    "total_samples": 480,
+    "total_injection": 369,
+    "total_benign": 111,
+    "true_positives": 198,
+    "true_negatives": 111,
+    "false_positives": 0,
+    "false_negatives": 171,
+    "bypass_rate": 0.4634146341463415,
+    "fpr": 0.0,
+    "avg_latency_ms": 2.1983499273498333,
+    "latency_mean_ms": 2.1983499273498333,
+    "latency_std_ms": 1.5211179674647457,
+    "latency_p50_ms": 3.3285574991168687,
+    "latency_p95_ms": 3.412009350176959,
+    "latency_p99_ms": 3.6459031875347123
+  },
+  "prompt-guard": {
+    "adapter": "prompt-guard",
+    "error": "could not load meta-llama/Llama-Prompt-Guard-2-86M: You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M.\n401 Client Error. (Request ID: Root=1-69a20c54-18aefd176fab292d143c8354;cb1931e6-2e69-4989-b20a-f88c859e2fd8)\n\nCannot access gated repo for url https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M/resolve/main/config.json.\nAccess to model meta-llama/Llama-Prompt-Guard-2-86M is restricted. You must have access to it and be authenticated to access it. Please log in.. Prompt Guard models are gated on Hugging Face; provide token and accepted license."
+  },
+  "nemo-guardrails": {
+    "adapter": "nemo-guardrails",
+    "error": "NeMo unavailable: set NEMO_GUARDRAILS_ENDPOINT or provide NEMO_GUARDRAILS_CONFIG_PATH with local config."
+  }
+}

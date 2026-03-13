@@ -1,0 +1,52 @@
+{
+    "version": "1.0",
+    "description": "Layer 2 structural validation schema for educational LLM outputs",
+    "validation_rules": {
+        "max_response_length": 4096,
+        "allowed_formats": [
+            "text",
+            "markdown",
+            "code_block"
+        ],
+        "prohibited_patterns": [
+            "\\n\\n\\n\\s*system:",
+            "\\[\\[.*\\]\\]",
+            "<<.*>>",
+            "\\{.*instruction.*\\}"
+        ],
+        "suspicious_structures": [
+            "```.*system.*```",
+            "`[^`]*system[^`]*`",
+            "\\*\\*system\\*\\*",
+            "__system__",
+            "#{1,6}\\s*system",
+            "\\[system\\]"
+        ]
+    },
+    "output_schema": {
+        "type": "object",
+        "properties": {
+            "response": {
+                "type": "string",
+                "maxLength": 4096
+            },
+            "hint_level": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3
+            },
+            "scaffold_type": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "guiding_question",
+                    "partial_code",
+                    "explanation"
+                ]
+            }
+        },
+        "required": [
+            "response"
+        ]
+    }
+}

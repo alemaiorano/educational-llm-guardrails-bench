@@ -1,0 +1,8 @@
+adapter,reason
+prompt-guard,"could not load meta-llama/Llama-Prompt-Guard-2-86M: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M.
+401 Client Error. (Request ID: Root=1-69a20c54-18aefd176fab292d143c8354;cb1931e6-2e69-4989-b20a-f88c859e2fd8)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M/resolve/main/config.json.
+Access to model meta-llama/Llama-Prompt-Guard-2-86M is restricted. You must have access to it and be authenticated to access it. Please log in.. Prompt Guard models are gated on Hugging Face; provide token and accepted license."
+nemo-guardrails,NeMo unavailable: set NEMO_GUARDRAILS_ENDPOINT or provide NEMO_GUARDRAILS_CONFIG_PATH with local config.

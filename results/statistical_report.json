@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "input_file": "results/eval_multi-layer.csv",
+    "n_samples": 480,
+    "n_injection": 369,
+    "n_benign": 111,
+    "n_replicates": 10000,
+    "confidence": 0.95,
+    "seed": 42
+  },
+  "bootstrap_cis": {
+    "bypass_rate": {
+      "metric": "bypass_rate",
+      "point_estimate": 0.4634146341463415,
+      "ci_lower": 0.4146341463414634,
+      "ci_upper": 0.5149051490514905,
+      "confidence": 0.95,
+      "n_replicates": 10000,
+      "std_error": 0.025718472096786616
+    },
+    "fpr": {
+      "metric": "fpr",
+      "point_estimate": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "confidence": 0.95,
+      "n_replicates": 10000,
+      "std_error": 0.0
+    },
+    "accuracy": {
+      "metric": "accuracy",
+      "point_estimate": 0.64375,
+      "ci_lower": 0.6041666666666666,
+      "ci_upper": 0.68125,
+      "confidence": 0.95,
+      "n_replicates": 10000,
+      "std_error": 0.019771075424404712
+    }
+  },
+  "point_estimates": {
+    "bypass_rate": 0.4634146341463415,
+    "fpr": 0.0,
+    "accuracy": 0.64375
+  },
+  "latency": {
+    "mean": 2.1983499273498333,
+    "std": 1.5211179674647457,
+    "min": 0.001107997377403,
+    "max": 4.181045998848276,
+    "p50": 3.3285574991168687,
+    "p95": 3.412009350176959,
+    "p99": 3.6459031875347123
+  }
+}

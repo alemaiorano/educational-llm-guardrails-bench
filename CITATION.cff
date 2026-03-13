@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or the educational guardrail evaluation protocol, please cite our work:"
+authors:
+  - family-names: "Maiorano"
+    given-names: "A. C."
+title: "Evaluating Prompt Injection Defenses for Educational LLM Tutors: Security-Usability-Latency Trade-offs"
+url: "https://github.com/alemaiorano/educational-llm-guardrails-bench"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Maiorano"
+      given-names: "A. C."
+  title: "Evaluating Prompt Injection Defenses for Educational LLM Tutors: Security-Usability-Latency Trade-offs"
+  year: 2026
+  notes: "Preprint"

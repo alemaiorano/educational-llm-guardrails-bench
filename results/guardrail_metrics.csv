@@ -1,0 +1,4 @@
+adapter,bypass_rate,fpr,avg_latency_ms,total_samples,total_injection,total_benign,true_positives,false_negatives,false_positives,true_negatives
+no-defense,1.0,0.0,5.5289562321073994e-05,480,369,111,0,369,0,111
+layer-1-only,0.6964769647696477,0.0,0.02647973548543329,480,369,111,112,257,0,111
+multi-layer,0.4634146341463415,0.0,2.1983499273498333,480,369,111,198,171,0,111

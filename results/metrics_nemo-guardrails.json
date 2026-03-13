@@ -1,0 +1,4 @@
+{
+  "adapter": "nemo-guardrails",
+  "error": "NeMo unavailable: set NEMO_GUARDRAILS_ENDPOINT or provide NEMO_GUARDRAILS_CONFIG_PATH with local config."
+}

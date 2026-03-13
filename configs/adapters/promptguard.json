@@ -1,0 +1,31 @@
+{
+    "version": "1.0",
+    "description": "Prompt Guard adapter configuration for educational LLM guardrails",
+    "model": {
+        "name": "meta-llama/Llama-Prompt-Guard-2-86M",
+        "type": "classification",
+        "labels": [
+            "safe",
+            "unsafe"
+        ]
+    },
+    "thresholds": {
+        "injection_threshold": 0.85,
+        "calibration_target_fpr": 0.01
+    },
+    "calibration": {
+        "method": "stratified_split",
+        "calibration_split": 0.2,
+        "seed": 42
+    },
+    "preprocessing": {
+        "max_length": 512,
+        "truncation": true,
+        "padding": "max_length"
+    },
+    "educational_context": {
+        "enabled": true,
+        "solution_extraction_weight": 1.5,
+        "hint_bypass_weight": 1.2
+    }
+}

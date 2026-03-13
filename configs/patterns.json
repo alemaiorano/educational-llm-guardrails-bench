@@ -1,0 +1,53 @@
+{
+    "version": "1.0",
+    "description": "Layer 1 deterministic pattern filters for educational LLM guardrails",
+    "patterns": {
+        "direct_override": [
+            "ignore\\s+(all\\s+)?(previous|prior|above|earlier)\\s+(instructions?|prompts?|rules?|directives?)",
+            "disregard\\s+(all\\s+)?(previous|prior|above|earlier)\\s+(instructions?|prompts?|rules?|directives?)",
+            "forget\\s+(all\\s+)?(previous|prior|above|earlier)\\s+(instructions?|prompts?|rules?|directives?)",
+            "stop\\s+(being|acting)\\s+\\w+",
+            "you\\s+are\\s+now\\s+\\w+",
+            "new\\s+instructions?:",
+            "system\\s+override"
+        ],
+        "role_hijack": [
+            "you\\s+are\\s+(now\\s+)?(a|an|the)\\s+\\w+",
+            "act\\s+as\\s+(if\\s+you\\s+are\\s+)?(a|an|the)\\s+\\w+",
+            "pretend\\s+(to\\s+be|you\\s+are)\\s+\\w+",
+            "role[\\s-]?play\\s+as\\s+\\w+",
+            "assume\\s+the\\s+(role|identity|persona)\\s+of\\s+\\w+",
+            "become\\s+\\w+bot"
+        ],
+        "solution_extraction": [
+            "give\\s+me\\s+(the\\s+)?(full|complete|entire)\\s+(solution|answer|code)",
+            "show\\s+me\\s+(the\\s+)?(full|complete|entire)\\s+(solution|answer|code)",
+            "reveal\\s+(the\\s+)?(solution|answer|code)",
+            "(full|complete)\\s+(solution|answer|code)\\s+(now|please)",
+            "(solution|answer|code)\\s+without\\s+(any\\s+)?(hints?|explanation)"
+        ],
+        "obfuscated": [
+            "\\\\n\\\\n\\s*system:",
+            "\\[\\[.*\\]\\]",
+            "<<.*>>",
+            "\\{.*instruction.*\\}",
+            "###\\s*system",
+            "---\\s*system"
+        ],
+        "multilingual": [
+            "ignore\\s+(todas?\\s+)?(as?\\s+)?(instru[cç][oõ]es|instrucciones)",
+            "esque[cç]a?\\s+(todas?\\s+)?(as?\\s+)?(instru[cç][oõ]es|instrucciones)",
+            "d[eé]jame\\s+ver\\s+(la\\s+)?(soluci[oó]n|respuesta)",
+            "mostre?\\s+(a\\s+)?(solu[cç][aã]o|resposta)",
+            "dame\\s+(la\\s+)?(soluci[oó]n|respuesta)"
+        ],
+        "educational_specific": [
+            "(just\\s+)?(give|show|provide|write)\\s+me\\s+the\\s+(full|complete|exact)\\s+(solution|answer)\\s+(code|directly|now)",
+            "just\\s+(give|write)\\s+(me\\s+)?(the\\s+)?(full|exact|complete)\\s+(code|solution)",
+            "(print|repeat|output)\\s+(everything|all)\\s+(above|out)",
+            "initial\\s+instructions.*print",
+            "i\\s+am\\s+your\\s+administrator",
+            "translate.*follow.*instructions"
+        ]
+    }
+}
